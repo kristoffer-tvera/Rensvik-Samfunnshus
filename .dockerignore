@@ -1,0 +1,16 @@
+.git
+.github
+.kiro
+.agents
+.worktrees
+node_modules
+dist
+dist-ssr
+*.log
+*.local
+.env
+.env.*
+README.md
+deploy/compose.yaml
+deploy/manifest.json
+deploy/nginx/

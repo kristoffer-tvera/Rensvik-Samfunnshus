@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "site": "rensvik-samfunnshus",
+  "domains": ["xn--tver-toa.com"],
+  "ports": [18090],
+  "checks": [
+    { "url": "https://xn--tver-toa.com/", "status": 200 },
+    { "url": "https://xn--tver-toa.com/healthz", "status": 200 }
+  ]
+}
