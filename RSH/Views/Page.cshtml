@@ -1,7 +1,0 @@
-﻿@inherits Umbraco.Web.Mvc.UmbracoTemplatePage<ContentModels.Page>
-@using ContentModels = Umbraco.Web.PublishedContentModels;
-@{
-    Layout = "Master.cshtml";
-}
-
-@Html.GetGridHtml(Model.Content, "grid", "Bootstrap4")
