@@ -1,0 +1,48 @@
+{
+  "columns": {
+    "weekday": "Hverdag",
+    "weekend": "Helg (fre–søn)",
+    "singleWeekendDay": "Enkeltdag i helg"
+  },
+  "rooms": [
+    { "name": "Lillesalen", "weekday": 1900, "weekend": 3150, "singleWeekendDay": 2300 },
+    { "name": "Storsalen", "weekday": 3150, "weekend": 4200, "singleWeekendDay": 3400 },
+    { "name": "Hele huset", "weekday": 3450, "weekend": 6300, "singleWeekendDay": 4400, "note": "Trenger dere mer areal, kan hele huset leies." }
+  ],
+  "packages": [
+    {
+      "title": "Bryllup",
+      "price": 6300,
+      "priceNote": "hele helgen",
+      "text": "Hele huset leies ut fra fredag klokken 16 til søndag klokken 18."
+    },
+    {
+      "title": "Barnedåp og konfirmasjon",
+      "text": "Leien gjelder fra fredag eller lørdag klokken 14 til påfølgende dag klokken 20. Vi leier ikke ut dagen i forkant."
+    },
+    {
+      "title": "Ungdomsfest",
+      "price": 7500,
+      "priceNote": "per dag",
+      "text": "Storsalen leies ut med foresatt som tilstedeværende leietaker, både hverdag og helg. Egne regler gjelder."
+    },
+    {
+      "title": "Midt-uke-tilbud",
+      "price": 1000,
+      "priceNote": "per kveld",
+      "text": "Lei hallen med 25 sitteplasser fra mandag morgen til fredag klokken 12. Du vasker selv."
+    }
+  ],
+  "included": [
+    "Vask av gulv og toaletter",
+    "Kjøkken og hall"
+  ],
+  "hours": "Fredag og lørdag leies huset fra klokken 14:00 til klokken 12:00 neste dag. På hverdager etter avtale.",
+  "extras": [
+    { "label": "Nøkkel dagen før", "price": 500, "unit": "tillegg i leieprisen" },
+    { "label": "Bord", "price": 30, "unit": "per stk." },
+    { "label": "Stoler", "price": 10, "unit": "per stk." },
+    { "label": "Tallerken med bestikk", "price": 12, "unit": "per stk." },
+    { "label": "Tallerken uten bestikk", "price": 8, "unit": "per stk." }
+  ]
+}

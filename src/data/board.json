@@ -1,0 +1,15 @@
+{
+  "members": [
+    { "role": "Leder", "name": "Martin Nautnes Kvisvik", "phone": "48403565" },
+    { "role": "Styremedlem", "name": "Roger Kvammen", "phone": "90655323" },
+    { "role": "Styremedlem", "name": "Else Marit Blomvik", "phone": "95009022" },
+    { "role": "Styremedlem", "name": "Ingrid Antonie Nautnes Kvisvik", "phone": "94424369" },
+    { "role": "Styremedlem", "name": "Tord Eirik Bøe", "phone": "99598196" },
+    { "role": "Styremedlem", "name": "Merete Bolsø", "phone": "95009022" },
+    { "role": "Styremedlem", "name": "Viktor Dahl", "phone": "95472082" },
+    { "role": "Styremedlem", "name": "Rolf J Tverå / Linda Andersen", "phone": "90150437 / 97506944" },
+    { "role": "Styremedlem", "name": "Kamilla Dahle Hals" },
+    { "role": "Styremedlem", "name": "Kristine Andersen Tverå" },
+    { "role": "Revisor / forretningsfører", "name": "Kristian Hansen Juvik / Terje Dragseth" }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "eyebrow": "Rensvik · Frei",
+    "title": "Samles. Feir. Husk.",
+    "lead": "Rensvik Samfunnshus er et møte-, selskaps- og utstillingslokale, strategisk plassert ved riksvei 70 og like ved Rensvik Skole. Her er det plass til både den store festen og den lille sammenkomsten.",
+    "image": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2000&q=80"
+  },
+  "facts": [
+    { "value": "180", "label": "gjester i Storsalen", "detail": "150 til bords" },
+    { "value": "70", "label": "parkeringsplasser", "detail": "fordelt på 3 områder" },
+    { "value": "3", "label": "rom å velge mellom", "detail": "Storsal, Lillesal og Hall" },
+    { "value": "Internett", "label": "bredbånd", "detail": "tilgjengelig via WIFI" }
+  ],
+  "occasions": {
+    "title": "Hva skal dere feire?",
+    "lead": "Huset brukes til alt fra barnedåp til bryllup. Her er noen av de vanligste anledningene.",
+    "items": [
+      { "title": "Bursdager", "text": "Fra barnebursdagen til førtiårsdagen.", "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Bryllup", "text": "Hele huset, fra fredag ettermiddag til søndag kveld.", "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Dåp og konfirmasjon", "text": "Lei fra klokken 14 og rundt hele dagen etter.", "image": "https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Høytider og fester", "text": "Jul, påske, 17. mai eller bare en god grunn.", "image": "https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Møter og kurs", "text": "Lillesalen og hallen passer for mindre grupper.", "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Utstillinger", "text": "Romslige lokaler og enkel tilkomst for alle.", "image": "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80" }
+    ]
+  },
+  "accessibility": {
+    "title": "Enkel tilkomst for alle",
+    "text": "Det er enkel tilkomst for rullestolbrukere, og parkeringen ligger tett på inngangen."
+  },
+  "cta": {
+    "title": "Klar for å booke?",
+    "text": "Ring utleietelefonen, så finner vi en dato som passer. Se gjerne priser og regler først."
+  }
+}

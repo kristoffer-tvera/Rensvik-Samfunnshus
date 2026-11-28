@@ -1,0 +1,43 @@
+{
+  "intro": "Ring utleietelefonen for å sjekke ledige datoer og booke. Her er det du trenger å vite før du leier.",
+  "bookingHelp": {
+    "title": "Slik booker du",
+    "steps": [
+      "Ring utleietelefonen og si hvilken dato og hvilket rom du er ute etter.",
+      "Fortell oss hva du skal bruke huset til, og omtrent hvor mange dere blir.",
+      "Si fra hvis du trenger å leie bord, stoler eller servise.",
+      "Du får vite hvem som leverer ut nøkkelen. Nøkkelen utleveres mot innbetalt leie."
+    ],
+    "shortTerm": "Enkelte dager og uker er det bare utleid på kveld eller dagtid, så ring gjerne hvis du trenger korttidsleie."
+  },
+  "fixedRentals": {
+    "title": "Fast utleie",
+    "text": "Vi har for tiden fast utleie mandag kveld, tirsdag formiddag hver uke, tirsdag kveld annenhver uke og onsdag kveld."
+  },
+  "tenantDuties": {
+    "title": "Viktig informasjon",
+    "items": [
+      "Nøkkel utleveres kun mot innbetalt leie.",
+      "Før arrangementet gjennomgår utleier sikkerhetsprosedyrene for huset.",
+      "Vask av gulv og toaletter er inkludert i leien. Leietaker vasker bord og stoler, rydder og fjerner søppel.",
+      "Er gulvene meget tilgriset, må leietaker vaske dem selv.",
+      "Skade på møbler og inventar erstattes av leietaker."
+    ]
+  },
+  "youthRules": {
+    "title": "Regler for utleie til ungdom under 25 år",
+    "intro": "Ved lukkede ungdomsfester krever styret blant annet at:",
+    "items": [
+      "foresatte står som leietaker hvis arrangøren er under 25 år",
+      "foresatte er til stede under hele arrangementet. Leietaker er beredskapsansvarlig, og det begrenser hærverk og skader",
+      "det er 4 vakter for 50 gjester. Vaktene må være over 25 år, og det kommer en ekstra vakt for hver 25. gjest",
+      "leietaker er ansvarlig for skader. Er toalettene tilsølt med spy, tilkommer det en bot på kr 500 hvis leietaker ikke vasker selv"
+    ],
+    "notes": [
+      "Huset er dimensjonert for 188 gjester.",
+      "Offentlig fest er ikke tillatt.",
+      "Detaljer står på side 2 i leieavtalen. Ta kontakt hvis noe er uklart.",
+      "Huset forbeholder seg retten til å inspisere arrangementer for å sjekke at leieavtalen overholdes. Det gjelder særlig at ansvarlig leietaker og vakter er til stede."
+    ]
+  }
+}

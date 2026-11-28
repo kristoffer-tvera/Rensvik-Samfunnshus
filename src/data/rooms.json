@@ -1,0 +1,52 @@
+[
+  {
+    "id": "storsal",
+    "name": "Storsalen",
+    "capacity": "180 gjester",
+    "summary": "Det store selskapsrommet. 180 personer i salen, 150 til bords.",
+    "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80",
+    "details": [
+      "38 bord og 150 stoler, i tillegg 30 polstrede stoler etter avtale",
+      "Projektorlerret på 3×3 meter (elektrisk, nedsenkbart)",
+      "Vi har ikke projektor, så ta med egen",
+      "Vi har ikke musikkanlegg"
+    ]
+  },
+  {
+    "id": "lillesal",
+    "name": "Lillesalen",
+    "capacity": "30 plasser",
+    "summary": "Stuen. Komfortabelt rom for mindre selskap, møter og kurs.",
+    "image": "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80",
+    "details": [
+      "Komfortable sitteplasser for 30",
+      "Nedtrekkbart lerret på 2×2 meter for film og presentasjoner",
+      "Vi har ikke projektor, så ta med egen"
+    ]
+  },
+  {
+    "id": "hall",
+    "name": "Hallen",
+    "capacity": "25–30 plasser",
+    "summary": "Romslig hall som også kan leies alene til en rimelig pris midt i uka.",
+    "image": "https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=80",
+    "details": [
+      "25–30 sitteplasser",
+      "Midt-uke-tilbud: kr 1 000 per kveld",
+      "Kjøkken og hall er alltid inkludert i leieprisen"
+    ]
+  },
+  {
+    "id": "kjokken",
+    "name": "Kjøkkenet",
+    "capacity": "Utstyr for 140",
+    "summary": "Fullt utstyrt nylig renovert kjøkken som alltid er inkludert i leien.",
+    "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80",
+    "details": [
+      "Bestikk, fat og glass til 140 personer",
+      "Mikrobølgeovn, komfyr, kokeplater, isbitmaskin og oppvaskmaskin",
+      "Diverse kasseroller",
+      "To kaffetraktere. Husk å ta med filter og kaffe"
+    ]
+  }
+]

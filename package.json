@@ -1,5 +1,5 @@
 {
-  "name": "vite-react-typescript-starter",
+  "name": "rensvik-samfunnshus",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,7 +11,9 @@
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "wouter": "3.13.0",
+    "yet-another-react-lightbox": "3.33.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",

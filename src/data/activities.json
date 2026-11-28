@@ -1,0 +1,37 @@
+{
+  "intro": "Det er stor aktivitet på huset gjennom hele året. Her møtes lag, foreninger, skole og naboer.",
+  "highlight": {
+    "name": "Rensvik Kulturkollektiv",
+    "short": "RKK",
+    "text": "Rensvik Kulturkollektiv er en viktig aktør som skaper mye liv på huset. Målet er å skape trivsel i nærmiljøet gjennom aktiviteter.",
+    "offers": ["Kulturkveld og revy i oktober", "Kurs", "Turer", "Arrangementer"],
+    "membership": "Alle som ønsker å bli medlem tar kontakt med Sissel/Aud eller andre RKK-medlemmer.",
+    "link": { "label": "Besøk RKK sin hjemmeside", "href": "https://sites.google.com/a/rensvikkultur.no/rkk/" },
+    "board": {
+      "title": "Styret i RKK",
+      "members": [
+        "Sissel Bergsnev / Aud Eide (leder)",
+        "Dagny Roksvåg",
+        "Narvid Raknes",
+        "Greta Mikaelsen",
+        "Linda Andersen"
+      ]
+    }
+  },
+  "tenants": {
+    "title": "Andre som bruker huset",
+    "items": [
+      "Rensvik Velforening",
+      "Rensvik Skole",
+      "Kristiansund Kommune",
+      "Bedrifter",
+      "Lag og foreninger",
+      "Privatpersoner"
+    ],
+    "extra": "Huset er også et godt alternativ for arrangementer for den videregående skole."
+  },
+  "weekly": {
+    "title": "Faste aktiviteter",
+    "text": "Det er fast utleie mandag kveld, tirsdag formiddag hver uke, tirsdag kveld annenhver uke og onsdag kveld."
+  }
+}

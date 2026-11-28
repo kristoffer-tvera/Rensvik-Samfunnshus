@@ -1,0 +1,34 @@
+{
+  "name": "Rensvik Samfunnshus",
+  "tagline": "Huset for de store øyeblikkene",
+  "description": "Møte-, selskaps- og utstillingslokale ved riksvei 70, like ved Rensvik Skole.",
+  "built": "Bygget på dugnad og innviet høsten 1991",
+  "phone": {
+    "label": "400 19 279",
+    "href": "tel:+4740019279",
+    "caption": "Utleietelefon"
+  },
+  "address": {
+    "street": "Rensvikstubben 1",
+    "postcode": "6520",
+    "city": "Frei",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rensvikstubben+1+6520+Frei"
+  },
+  "organisation": {
+    "legalName": "Rensvik Samfunnshus SA",
+    "number": "875 492 802",
+    "since": "Selskapet ble gjort om til SA i 2013.",
+    "bank": {
+      "name": "Sparebank 1 Nordvest",
+      "account": "3930.08.43887"
+    }
+  },
+  "lostAndFound": "Har du glemt noe etter utleie? Ring utleietelefonen, så avtaler vi tidspunkt for avhenting.",
+  "nav": [
+    { "label": "Hjem", "path": "/" },
+    { "label": "Bilder", "path": "/bilder" },
+    { "label": "Utleie", "path": "/utleie" },
+    { "label": "Om oss", "path": "/om-oss" },
+    { "label": "Aktivitet", "path": "/aktivitet" }
+  ]
+}
