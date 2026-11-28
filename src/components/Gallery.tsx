@@ -6,6 +6,8 @@ export interface Photo {
   src: string
   alt: string
   category: string
+  width: number
+  height: number
 }
 
 /** Filterable masonry grid that opens a lightbox on click. */
@@ -35,7 +37,7 @@ export default function Gallery({ photos, categories }: { photos: Photo[]; categ
         {visible.map((photo, i) => (
           <li key={photo.src}>
             <button type="button" className="gallery__item" onClick={() => setIndex(i)}>
-              <img src={photo.src} alt={photo.alt} loading="lazy" />
+              <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
               <span className="visually-hidden">Åpne bilde i stor visning</span>
             </button>
           </li>

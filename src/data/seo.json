@@ -1,0 +1,40 @@
+{
+  "note": "Titles stay under ~60 characters and descriptions under ~155 so Google does not truncate them. Paths must match the routes in App.tsx.",
+  "shareImage": {
+    "src": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&h=630&q=80",
+    "alt": "Pyntet selskapssal i Rensvik Samfunnshus",
+    "width": 1200,
+    "height": 630
+  },
+  "venue": {
+    "capacity": 180,
+    "foundingDate": "1991",
+    "amenities": ["Trådløst internett", "Rullestoltilgang", "Parkering (ca. 70 plasser)", "Fullt utstyrt kjøkken"]
+  },
+  "routes": {
+    "/": {
+      "title": "Rensvik Samfunnshus | Leie lokale til fest og bryllup i Frei",
+      "description": "Lei Rensvik Samfunnshus til bryllup, bursdag og konfirmasjon. Storsal for 180 gjester, kjøkken og 70 parkeringsplasser, ved riksvei 70 i Frei."
+    },
+    "/bilder": {
+      "title": "Bilder av Rensvik Samfunnshus | Saler, kjøkken og fester",
+      "description": "Se bilder av Storsalen, Lillesalen, hallen og kjøkkenet i Rensvik Samfunnshus, og hvordan huset ser ut når det er pyntet til fest."
+    },
+    "/utleie": {
+      "title": "Leie lokale i Frei: priser og regler | Rensvik Samfunnshus",
+      "description": "Priser for Storsalen, Lillesalen og hele huset, pakker til bryllup og konfirmasjon, regler for leietaker og hvordan du booker. Ring 400 19 279."
+    },
+    "/om-oss": {
+      "title": "Om Rensvik Samfunnshus | Styret og historien",
+      "description": "Rensvik Samfunnshus ble bygget på dugnad og innviet høsten 1991. Møt styret og les om selskapet bak huset."
+    },
+    "/aktivitet": {
+      "title": "Aktivitet i Rensvik Samfunnshus | Rensvik Kulturkollektiv",
+      "description": "Det skjer mye i Rensvik Samfunnshus gjennom hele året: kulturkveld og revy med Rensvik Kulturkollektiv, kurs, turer og faste leietakere."
+    }
+  },
+  "notFound": {
+    "title": "Fant ikke siden | Rensvik Samfunnshus",
+    "description": "Siden du leter etter finnes ikke. Gå til forsiden for å finne utleie, bilder og kontaktinformasjon."
+  }
+}

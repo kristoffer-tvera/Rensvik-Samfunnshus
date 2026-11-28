@@ -1,10 +1,8 @@
 import CallToAction from '../components/CallToAction'
 import PageHeader from '../components/PageHeader'
 import activities from '../data/activities.json'
-import { usePageTitle } from '../lib/hooks'
 
 export default function Aktivitet() {
-  usePageTitle('Aktivitet')
   const { highlight, tenants, weekly } = activities
 
   return (

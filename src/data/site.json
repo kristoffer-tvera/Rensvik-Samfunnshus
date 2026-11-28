@@ -8,10 +8,15 @@
     "href": "tel:+4740019279",
     "caption": "Utleietelefon"
   },
+  "url": "https://www.rensviksamfunnshus.no",
+  "locale": "nb_NO",
   "address": {
     "street": "Rensvikstubben 1",
     "postcode": "6520",
     "city": "Frei",
+    "municipality": "Kristiansund",
+    "region": "Møre og Romsdal",
+    "geo": { "latitude": 63.0957357, "longitude": 7.8156363 },
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rensvikstubben+1+6520+Frei"
   },
   "organisation": {

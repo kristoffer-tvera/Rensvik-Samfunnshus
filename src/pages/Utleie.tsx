@@ -5,10 +5,8 @@ import rental from '../data/rental.json'
 import rooms from '../data/rooms.json'
 import site from '../data/site.json'
 import { formatKr } from '../lib/format'
-import { usePageTitle } from '../lib/hooks'
 
 export default function Utleie() {
-  usePageTitle('Utleie')
   const { columns } = pricing
 
   return (

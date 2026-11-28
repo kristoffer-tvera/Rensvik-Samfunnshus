@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'wouter'
 import site from '../data/site.json'
-import { useScrollToTop } from '../lib/hooks'
+import { usePageMeta, useScrollToTop } from '../lib/hooks'
 
 function NavLink({ path, label, onNavigate }: { path: string; label: string; onNavigate: () => void }) {
   const [location] = useLocation()
@@ -98,6 +98,7 @@ function Footer() {
 
 export default function Layout({ children }: { children: ReactNode }) {
   useScrollToTop()
+  usePageMeta()
   return (
     <>
       <a className="skip-link" href="#innhold">

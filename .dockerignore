@@ -14,3 +14,4 @@ README.md
 deploy/compose.yaml
 deploy/manifest.json
 deploy/nginx/
+dist-server

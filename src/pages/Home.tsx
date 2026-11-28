@@ -3,15 +3,14 @@ import CallToAction from '../components/CallToAction'
 import home from '../data/home.json'
 import rooms from '../data/rooms.json'
 import site from '../data/site.json'
-import { usePageTitle } from '../lib/hooks'
 
 export default function Home() {
-  usePageTitle()
   const { hero, facts, occasions, accessibility, cta } = home
 
   return (
     <>
-      <section className="hero" style={{ backgroundImage: `url(${hero.image})` }}>
+      <section className="hero">
+        <img className="hero__img" src={hero.image} alt={hero.imageAlt} fetchPriority="high" />
         <div className="hero__overlay">
           <div className="container hero__content">
             <p className="eyebrow eyebrow--light">{hero.eyebrow}</p>

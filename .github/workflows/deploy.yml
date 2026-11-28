@@ -119,8 +119,25 @@ jobs:
             sleep 2
           done
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/)" = 200
-          test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/utleie)" = 200
-          test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/deep/link)" = 200
+          for route in utleie bilder om-oss aktivitet robots.txt sitemap.xml; do
+            test "$(curl --silent --output /dev/null --write-out '%{http_code}' "http://127.0.0.1:18090/$route")" = 200
+          done
+          # Unknown URLs must be real 404s (not soft 404s) and carry noindex.
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/deep/link)" = 404
+          # (Bodies go through variables: `curl | grep -q` can fail with SIGPIPE under pipefail.)
+          not_found_page="$(curl --silent http://127.0.0.1:18090/deep/link)"
+          grep -q 'content="noindex"' <<<"$not_found_page"
+          # Prerendered content, canonical URL and structured data are in the raw HTML.
+          home_page="$(curl --fail --silent http://127.0.0.1:18090/)"
+          grep -q 'application/ld+json' <<<"$home_page"
+          grep -q 'rel="canonical" href="https://www.rensviksamfunnshus.no/"' <<<"$home_page"
+          rental_page="$(curl --fail --silent http://127.0.0.1:18090/utleie)"
+          grep -q '<h1>Priser, regler og booking</h1>' <<<"$rental_page"
+          # Old V1 URLs redirect permanently; duplicate URL forms collapse to one.
+          for pair in /arrangement=/aktivitet /kontakt-oss=/utleie /utleie/priser=/utleie /om-oss/=/om-oss /utleie.html=/utleie /index.html=/; do
+            from="${pair%%=*}"; to="${pair#*=}"
+            test "$(curl --silent --output /dev/null --write-out '%{http_code} %{redirect_url}' "http://127.0.0.1:18090$from")" = "301 http://127.0.0.1:18090$to"
+          done
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/assets/missing.js)" = 404
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/missing.svg)" = 404
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/api)" = 404
@@ -229,10 +246,21 @@ jobs:
               --output /dev/null "$url" \
               && grep -Fqi "Location: $expected_location" "$headers"
           }
+          # Staging domain only: it must stay out of search results. When the real
+          # domain (www.rensviksamfunnshus.no) gets its own nginx file and checks,
+          # drop this header check for that host.
+          header_is_present() {
+            local url="$1" header="$2" headers="$RUNNER_TEMP/seo-headers"
+            curl --silent --show-error --max-time 20 --dump-header "$headers" --output /dev/null "$url" \
+              && grep -Fqi "$header" "$headers"
+          }
           if status_is 200 https://xn--tver-toa.com/ \
             && status_is 200 https://xn--tver-toa.com/healthz \
             && status_is 200 https://xn--tver-toa.com/utleie \
-            && status_is 200 https://xn--tver-toa.com/deployment-check-deep-link \
+            && status_is 200 https://xn--tver-toa.com/sitemap.xml \
+            && header_is_present https://xn--tver-toa.com/ 'X-Robots-Tag: noindex' \
+            && status_is 301 https://xn--tver-toa.com/arrangement \
+            && status_is 404 https://xn--tver-toa.com/deployment-check-deep-link \
             && status_is 404 https://xn--tver-toa.com/api/health \
             && status_is 404 https://xn--tver-toa.com/assets/deployment-check-missing.js \
             && status_is 308 'http://xn--tver-toa.com/deployment-check?source=workflow' \

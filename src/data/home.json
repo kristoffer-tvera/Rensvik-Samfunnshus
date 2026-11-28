@@ -3,7 +3,8 @@
     "eyebrow": "Rensvik · Frei",
     "title": "Samles. Feir. Husk.",
     "lead": "Rensvik Samfunnshus er et møte-, selskaps- og utstillingslokale, strategisk plassert ved riksvei 70 og like ved Rensvik Skole. Her er det plass til både den store festen og den lille sammenkomsten.",
-    "image": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2000&q=80"
+    "image": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2000&q=80",
+    "imageAlt": "Pyntet selskapssal i Rensvik Samfunnshus"
   },
   "facts": [
     { "value": "180", "label": "gjester i Storsalen", "detail": "150 til bords" },

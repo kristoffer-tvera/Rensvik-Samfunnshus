@@ -1,10 +1,8 @@
 import Gallery from '../components/Gallery'
 import PageHeader from '../components/PageHeader'
 import gallery from '../data/gallery.json'
-import { usePageTitle } from '../lib/hooks'
 
 export default function Bilder() {
-  usePageTitle('Bilder')
   return (
     <>
       <PageHeader

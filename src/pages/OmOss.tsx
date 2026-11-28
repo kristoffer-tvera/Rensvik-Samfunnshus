@@ -2,10 +2,8 @@ import PageHeader from '../components/PageHeader'
 import board from '../data/board.json'
 import site from '../data/site.json'
 import { formatPhone, splitPhones } from '../lib/format'
-import { usePageTitle } from '../lib/hooks'
 
 export default function OmOss() {
-  usePageTitle('Om oss')
   const { organisation } = site
 
   return (
