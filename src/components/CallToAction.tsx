@@ -1,7 +1,14 @@
 import { Link } from 'wouter'
 import site from '../data/site.json'
 
-export default function CallToAction({ title, text }: { title: string; text: string }) {
+interface CallToActionProps {
+  title: string
+  text: string
+  /** Show the secondary "Se priser" link. Turn off on the pricing page itself. */
+  showPrices?: boolean
+}
+
+export default function CallToAction({ title, text, showPrices = true }: CallToActionProps) {
   return (
     <section className="cta">
       <div className="container cta__inner">
@@ -13,9 +20,11 @@ export default function CallToAction({ title, text }: { title: string; text: str
           <a className="button" href={site.phone.href}>
             Ring {site.phone.label}
           </a>
-          <Link className="button button--ghost" href="/utleie">
-            Se priser
-          </Link>
+          {showPrices && (
+            <Link className="button button--ghost" href="/utleie">
+              Se priser
+            </Link>
+          )}
         </div>
       </div>
     </section>

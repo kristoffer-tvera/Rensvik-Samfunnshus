@@ -1064,6 +1064,24 @@ address {
   transform: scale(1.03);
 }
 
+/* ---------- Booking embed ---------- */
+
+.stack {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.stack--narrow {
+  max-width: 880px;
+}
+
+.booking-embed {
+  display: block;
+  width: 100%;
+  border: 0;
+  overflow: hidden;
+}
+
 /* ---------- Call to action ---------- */
 
 .cta {

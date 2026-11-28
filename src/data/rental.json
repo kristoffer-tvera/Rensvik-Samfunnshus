@@ -1,18 +1,13 @@
 {
-  "intro": "Ring utleietelefonen for å sjekke ledige datoer og booke. Her er det du trenger å vite før du leier.",
-  "bookingHelp": {
-    "title": "Slik booker du",
-    "steps": [
-      "Ring utleietelefonen og si hvilken dato og hvilket rom du er ute etter.",
-      "Fortell oss hva du skal bruke huset til, og omtrent hvor mange dere blir.",
-      "Si fra hvis du trenger å leie bord, stoler eller servise.",
-      "Du får vite hvem som leverer ut nøkkelen. Nøkkelen utleveres mot innbetalt leie."
-    ],
-    "shortTerm": "Enkelte dager og uker er det bare utleid på kveld eller dagtid, så ring gjerne hvis du trenger korttidsleie."
+  "intro": "Send en bookingforespørsel og se hvilke dager som er ledige. Under finner du priser og det du trenger å vite før du leier.",
+  "booking": {
+    "title": "Sjekk ledige datoer og book",
+    "text": "Send en bookingforespørsel i skjemaet. Under skjemaet ser du hvilke dager som allerede er opptatt."
   },
   "fixedRentals": {
     "title": "Fast utleie",
-    "text": "Vi har for tiden fast utleie mandag kveld, tirsdag formiddag hver uke, tirsdag kveld annenhver uke og onsdag kveld."
+    "text": "Vi har for tiden fast utleie mandag kveld, tirsdag formiddag hver uke, tirsdag kveld annenhver uke og onsdag kveld.",
+    "shortTerm": "Enkelte dager og uker er det bare utleid på kveld eller dagtid. Trenger du korttidsleie, ta kontakt."
   },
   "tenantDuties": {
     "title": "Viktig informasjon",

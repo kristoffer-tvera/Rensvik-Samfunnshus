@@ -1,9 +1,9 @@
+import BookingEmbed from '../components/BookingEmbed'
 import CallToAction from '../components/CallToAction'
 import PageHeader from '../components/PageHeader'
 import pricing from '../data/pricing.json'
 import rental from '../data/rental.json'
 import rooms from '../data/rooms.json'
-import site from '../data/site.json'
 import { formatKr } from '../lib/format'
 
 export default function Utleie() {
@@ -13,29 +13,25 @@ export default function Utleie() {
     <>
       <PageHeader eyebrow="Utleie" title="Priser, regler og booking" lead={rental.intro} />
 
-      <section className="section section--flush">
-        <div className="container split split--top">
-          <div className="card card--accent">
-            <h2 className="card__title">{rental.bookingHelp.title}</h2>
-            <ol className="steps">
-              {rental.bookingHelp.steps.map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-            <p className="muted">{rental.bookingHelp.shortTerm}</p>
-            <a className="button" href={site.phone.href}>
-              Ring {site.phone.label}
-            </a>
+      <section className="section section--flush" id="book">
+        <div className="container">
+          <div className="section__head">
+            <h2>{rental.booking.title}</h2>
+            <p>{rental.booking.text}</p>
           </div>
-          <div className="card">
-            <h2 className="card__title">{rental.fixedRentals.title}</h2>
-            <p>{rental.fixedRentals.text}</p>
-            <p className="muted">{pricing.hours}</p>
+          <div className="stack stack--narrow">
+            <div className="card">
+              <h3 className="card__title">Bookingskjema</h3>
+              <BookingEmbed widget="form" title="Bookingskjema for leie av Rensvik Samfunnshus" />
+            </div>
+            <div className="card">
+              <h3 className="card__title">Ledige datoer</h3>
+              <BookingEmbed widget="availability" title="Kalender med ledige og opptatte datoer" />
+            </div>
           </div>
         </div>
       </section>
-
-      <section className="section" id="priser">
+      <section className="section section--tint" id="priser">
         <div className="container">
           <div className="section__head">
             <h2>Priser</h2>
@@ -109,7 +105,7 @@ export default function Utleie() {
         </div>
       </section>
 
-      <section className="section section--tint">
+      <section className="section">
         <div className="container">
           <div className="section__head">
             <h2>Rom og utstyr</h2>
@@ -132,7 +128,7 @@ export default function Utleie() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section--tint">
         <div className="container split split--top">
           <div>
             <h2>{rental.tenantDuties.title}</h2>
@@ -159,7 +155,25 @@ export default function Utleie() {
         </div>
       </section>
 
-      <CallToAction title="Har du spørsmål?" text="Vi hjelper gjerne. Ring utleietelefonen, så finner vi en løsning." />
+      <section className="section">
+        <div className="container split split--top">
+          <div className="card">
+            <h2 className="card__title">{rental.fixedRentals.title}</h2>
+            <p>{rental.fixedRentals.text}</p>
+            <p className="muted">{rental.fixedRentals.shortTerm}</p>
+          </div>
+          <div className="card">
+            <h2 className="card__title">Leietider</h2>
+            <p>{pricing.hours}</p>
+          </div>
+        </div>
+      </section>
+
+      <CallToAction
+        title="Fant du ikke svaret?"
+        text="Har du spørsmål som ikke dekkes av skjemaet eller denne siden, kan du ringe utleietelefonen."
+        showPrices={false}
+      />
     </>
   )
 }
