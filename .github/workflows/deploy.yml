@@ -143,8 +143,14 @@ jobs:
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/api)" = 404
           test "$(curl --silent --output /dev/null --write-out '%{http_code}' http://127.0.0.1:18090/api/health)" = 404
           asset="$(grep -oE '/assets/[^" ]+\.js' dist/index.html | head -n 1)"
-          curl --fail --silent --head http://127.0.0.1:18090/index.html | grep -qi 'Cache-Control: no-cache'
-          curl --fail --silent --head "http://127.0.0.1:18090$asset" | grep -qi 'Cache-Control: public, max-age=31536000, immutable'
+          # HTML pages must revalidate; hashed assets are cached for a year.
+          # (/index.html itself is a 301 to /, so check the real page URLs.)
+          home_headers="$(curl --fail --silent --head http://127.0.0.1:18090/)"
+          grep -qi 'Cache-Control: no-cache' <<<"$home_headers"
+          rental_headers="$(curl --fail --silent --head http://127.0.0.1:18090/utleie)"
+          grep -qi 'Cache-Control: no-cache' <<<"$rental_headers"
+          asset_headers="$(curl --fail --silent --head "http://127.0.0.1:18090$asset")"
+          grep -qi 'Cache-Control: public, max-age=31536000, immutable' <<<"$asset_headers"
           for attempt in {1..30}; do
             if [[ "$(docker inspect --format '{{.State.Health.Status}}' rensvik-samfunnshus-test)" == healthy ]]; then break; fi
             if [[ "$attempt" == 30 ]]; then docker logs rensvik-samfunnshus-test; exit 1; fi
