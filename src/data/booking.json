@@ -2,5 +2,6 @@
   "note": "Hosted booking project (https://booking.bzl.no). Same values as the embed.js script tags: data-form-id and data-months.",
   "origin": "https://booking.bzl.no",
   "formId": "0a99b350-191f-4b7c-8743-1a6763887ff1",
+  "lang": "no",
   "availabilityMonths": 2
 }

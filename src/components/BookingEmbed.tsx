@@ -20,6 +20,7 @@ export default function BookingEmbed({ widget, title }: { widget: Widget; title:
   const [height, setHeight] = useState<number>()
 
   const query = new URLSearchParams({ embed: '1' })
+  if (booking.lang) query.set('lang', booking.lang)
   if (widget === 'availability') {
     query.set('months', String(Math.min(Math.max(booking.availabilityMonths, 1), 6)))
   }
