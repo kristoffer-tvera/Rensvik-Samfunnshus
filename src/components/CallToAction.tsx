@@ -6,9 +6,13 @@ interface CallToActionProps {
   text: string
   /** Show the secondary "Se priser" link. Turn off on the pricing page itself. */
   showPrices?: boolean
+  /** Show the phone number as a secondary option. Reserved for special cases and unanswered questions. */
+  showPhone?: boolean
+  /** Label for the primary booking button. */
+  bookLabel?: string
 }
 
-export default function CallToAction({ title, text, showPrices = true }: CallToActionProps) {
+export default function CallToAction({ title, text, showPrices = true, showPhone = false, bookLabel = 'Gå til booking' }: CallToActionProps) {
   return (
     <section className="cta">
       <div className="container cta__inner">
@@ -17,13 +21,18 @@ export default function CallToAction({ title, text, showPrices = true }: CallToA
           <p>{text}</p>
         </div>
         <div className="cta__actions">
-          <a className="button" href={site.phone.href}>
-            Ring {site.phone.label}
-          </a>
+          <Link className="button" href="/utleie">
+            {bookLabel}
+          </Link>
           {showPrices && (
             <Link className="button button--ghost" href="/utleie">
               Se priser
             </Link>
+          )}
+          {showPhone && (
+            <a className="button button--ghost" href={site.phone.href}>
+              Ring {site.phone.label}
+            </a>
           )}
         </div>
       </div>

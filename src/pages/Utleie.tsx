@@ -173,6 +173,8 @@ export default function Utleie() {
         title="Fant du ikke svaret?"
         text="Har du spørsmål som ikke dekkes av skjemaet eller denne siden, kan du ringe utleietelefonen."
         showPrices={false}
+        showPhone
+        bookLabel="Til bookingskjemaet"
       />
     </>
   )

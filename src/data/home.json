@@ -1,7 +1,7 @@
 {
   "hero": {
     "eyebrow": "Rensvik · Frei",
-    "title": "Samles. Feir. Husk.",
+    "title": "Velkommen til vår nye bookingside",
     "lead": "Rensvik Samfunnshus er et møte-, selskaps- og utstillingslokale, strategisk plassert ved riksvei 70 og like ved Rensvik Skole. Her er det plass til både den store festen og den lille sammenkomsten.",
     "image": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2000&q=80",
     "imageAlt": "Pyntet selskapssal i Rensvik Samfunnshus"
@@ -30,6 +30,6 @@
   },
   "cta": {
     "title": "Klar for å booke?",
-    "text": "Ring utleietelefonen, så finner vi en dato som passer. Se gjerne priser og regler først."
+    "text": "Send en forespørsel i bookingskjemaet, så ser du ledige datoer med en gang. Se gjerne priser og regler først."
   }
 }

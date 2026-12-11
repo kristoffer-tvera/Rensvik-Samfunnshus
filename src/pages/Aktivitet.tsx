@@ -57,7 +57,7 @@ export default function Aktivitet() {
         </div>
       </section>
 
-      <CallToAction title="Vil dere bruke huset?" text="Lag, foreninger og bedrifter er velkomne. Ring, så finner vi en tid som passer." />
+      <CallToAction title="Vil dere bruke huset?" text="Lag, foreninger og bedrifter er velkomne. Send en forespørsel i bookingskjemaet, så finner vi en tid som passer." />
     </>
   )
 }

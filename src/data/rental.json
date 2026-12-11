@@ -1,12 +1,12 @@
 {
-  "intro": "Send en bookingforespørsel og se hvilke dager som er ledige. Under finner du priser og det du trenger å vite før du leier.",
+  "intro": "Her finner du bookingskjema, priser og det du trenger å vite før du leier lokalene.",
   "booking": {
     "title": "Sjekk ledige datoer og book",
-    "text": "Send en bookingforespørsel i skjemaet. Under skjemaet ser du hvilke dager som allerede er opptatt."
+    "text": "Send en bookingforespørsel i skjemaet. Under ser du også hvilke dager som allerede er opptatt."
   },
   "fixedRentals": {
     "title": "Fast utleie",
-    "text": "Vi har for tiden fast utleie mandag kveld, tirsdag formiddag hver uke, tirsdag kveld annenhver uke og onsdag kveld.",
+    "text": "Vi har for tiden fast utleie mandag kveld og tirsdag, både på dagtid og kveld.",
     "shortTerm": "Enkelte dager og uker er det bare utleid på kveld eller dagtid. Trenger du korttidsleie, ta kontakt."
   },
   "tenantDuties": {
