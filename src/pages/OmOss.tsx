@@ -10,8 +10,8 @@ export default function OmOss() {
     <>
       <PageHeader
         eyebrow="Om oss"
-        title="Et hus bygget av og for bygda"
-        lead="Huset ble bygget på dugnad og innviet høsten 1991. Siden har det vært et samlingspunkt i Rensvik."
+        title="Et hus bygget av og for nærmiljøet"
+        lead="Huset ble bygget på dugnad og innviet høsten 1991. Siden har det vært et samlingspunkt på Rensvik."
       />
 
       <section className="section section--flush">
@@ -35,6 +35,19 @@ export default function OmOss() {
                     ))}
                   </p>
                 )}
+              </li>
+            ))}
+          </ul>
+
+          <br />
+          <div className="section__head">
+            <h2>Andre</h2>
+          </div>
+          <ul className="people">
+            {board.others.map((person) => (
+              <li className="person" key={person.name}>
+                <p className="person__role">{person.role}</p>
+                <p className="person__name">{person.name}</p>
               </li>
             ))}
           </ul>
